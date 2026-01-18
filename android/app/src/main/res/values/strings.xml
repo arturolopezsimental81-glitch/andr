@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bodestat</string>
+    <string name="title_activity_main">Bodestat</string>
+    <string name="package_name">app.lovable.e0932360e8ad4490a5c36636eb6084f6</string>
+    <string name="custom_url_scheme">app.lovable.e0932360e8ad4490a5c36636eb6084f6</string>
+</resources>
